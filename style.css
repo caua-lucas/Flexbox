@@ -1,0 +1,56 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding: 0;
+}
+h1{
+    text-align: center;
+}
+.container{
+    margin: 10px;
+    border: 1px solid #9758A6;
+    display: flex;
+    flex-wrap: wrap;
+    width: 800px;
+    height: 700px;
+    display: flex;
+    align-items: center;
+
+
+ 
+
+}
+/* .block{
+    margin:100px;
+    height: 100px;
+    background: #CDD728;
+    border: 5px solid #9758A6;
+    border-radius: 5px;
+    color: black;
+    font-weight: bold;
+    text-align: center;
+    margin: 10px;
+    justify-content: space-between;
+    flex: 100px 1 1;
+    align-self: ;/* Parecido com o align-itens (alinhamento apenas para um item)
+    
+} */
+
+.block{
+    margin:100px;
+    height: 100px;
+    background: #CDD728;
+    border: 5px solid #9758A6;
+    border-radius: 5px;
+    color: black;
+    font-weight: bold;
+    text-align: center;
+    margin: 10px;
+    height: 100px;
+    display: flex;
+    flex-grow: 1;
+    
+}
+.block1{
+    align-self: flex-start;
+}
